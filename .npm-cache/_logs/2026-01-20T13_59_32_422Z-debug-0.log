@@ -1,0 +1,52 @@
+0 verbose cli /opt/homebrew/Cellar/node/25.3.0/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.7.0
+2 info using node@v25.3.0
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/zhoupengcheng/Desktop/clean-my-adobe/.npmrc
+5 silly config load:file:/Users/zhoupengcheng/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm install lucide-react framer-motion
+8 verbose argv "install" "lucide-react" "framer-motion"
+9 verbose logfile logs-max:10 dir:/Users/zhoupengcheng/Desktop/clean-my-adobe/.npm-cache/_logs/2026-01-20T13_59_32_422Z-
+10 verbose logfile /Users/zhoupengcheng/Desktop/clean-my-adobe/.npm-cache/_logs/2026-01-20T13_59_32_422Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest lucide-react@*
+15 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+16 http fetch GET https://registry.npmjs.org/lucide-react attempt 1 failed with ENOTFOUND
+17 http fetch GET https://registry.npmjs.org/lucide-react attempt 2 failed with ENOTFOUND
+18 http fetch GET https://registry.npmjs.org/lucide-react attempt 3 failed with ENOTFOUND
+19 silly fetch manifest framer-motion@*
+20 silly packumentCache full:https://registry.npmjs.org/framer-motion cache-miss
+21 http fetch GET https://registry.npmjs.org/framer-motion attempt 1 failed with ENOTFOUND
+22 http fetch GET https://registry.npmjs.org/framer-motion attempt 2 failed with ENOTFOUND
+23 http fetch GET https://registry.npmjs.org/framer-motion attempt 3 failed with ENOTFOUND
+24 silly placeDep ROOT framer-motion@ OK for: clean-my-adobe@0.1.0 want: *
+25 silly placeDep ROOT lucide-react@ OK for: clean-my-adobe@0.1.0 want: *
+26 verbose type system
+27 verbose stack FetchError: request to https://registry.npmjs.org/framer-motion failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+27 verbose stack     at ClientRequest.<anonymous> (/opt/homebrew/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+27 verbose stack     at ClientRequest.emit (node:events:508:28)
+27 verbose stack     at emitErrorEvent (node:_http_client:108:11)
+27 verbose stack     at _destroy (node:_http_client:962:9)
+27 verbose stack     at onSocketNT (node:_http_client:982:5)
+27 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+28 error code ENOTFOUND
+29 error syscall getaddrinfo
+30 error errno ENOTFOUND
+31 error network request to https://registry.npmjs.org/framer-motion failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+32 error network This is a problem related to network connectivity.
+32 error network In most cases you are behind a proxy or have bad network settings.
+32 error network
+32 error network If you are behind a proxy, please make sure that the
+32 error network 'proxy' config is set properly.  See: 'npm help config'
+33 silly unfinished npm timer reify 1768917572698
+34 silly unfinished npm timer reify:loadTrees 1768917572698
+35 verbose cwd /Users/zhoupengcheng/Desktop/clean-my-adobe
+36 verbose os Darwin 23.3.0
+37 verbose node v25.3.0
+38 verbose npm  v11.7.0
+39 verbose exit 1
+40 verbose code 1
+41 error A complete log of this run can be found in: /Users/zhoupengcheng/Desktop/clean-my-adobe/.npm-cache/_logs/2026-01-20T13_59_32_422Z-debug-0.log
